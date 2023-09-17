@@ -8,4 +8,4 @@
 | A | B | C |
 | A | B | C |
 | A | B | C |
-| \* | \* | TODO: We need to measure performance differences, if any. |
+| \- | \- | TODO: We need to measure performance differences, if any. |
