@@ -95,3 +95,10 @@ Follow these steps to release a new version of the package. For now, we are rele
     To github.com:vexflow/vexflow.git
        5ef40369..caea05cb  main -> main
     ```
+## Notes
+* Take a look at the `Gruntfile.js` at the release code. Search for the section beginning with `grunt.registerTask('release'`
+* If the release fails somewhere in the middle, don't worry! We can always manually release to GitHub and NPM (after bumping the patch version  number).
+* The release might not complete if it cannot access the `GITHUB_TOKEN` properly. You can try running the release with this command. Replace XXXXXXXX with your personal access token:
+    ```
+    GITHUB_TOKEN=XXXXXXXX grunt release:dry-run:alpha
+    ```
