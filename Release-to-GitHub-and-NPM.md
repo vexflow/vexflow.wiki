@@ -49,4 +49,4 @@ $ git remote show origin
 1. `cd vexflow-release/`
 1. `npm ci`
 1. `grunt clean`
-1. 
+1. x
