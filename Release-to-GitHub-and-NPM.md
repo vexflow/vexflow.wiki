@@ -46,6 +46,7 @@ Follow these steps to release a new version of the package. For now, we are rele
       Local ref configured for 'git push':
         main pushes to main (up to date)
     ```
+1. Build and test VexFlow. Make sure it is bug free! 😊
 
 ## Release Steps
 
