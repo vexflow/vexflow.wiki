@@ -47,10 +47,14 @@ Follow these steps to release a new version of the package. For now, we are rele
         main pushes to main (up to date)
     ```
 1. Build and test VexFlow. Make sure it is bug free! 😊
+1. OK, are we ready to release a new version? Let's get started...
 
 ## Release Steps
 
 1. `cd vexflow-release/`
 1. `npm ci`
-1. `grunt clean`
-1. x
+1. If you're unsure about this process, you can first do `grunt release:dry-run:alpha`. Adding the `dry-run` tag will walk you through the process without doing anything.
+1. If you're ready to release a new alpha, do this:
+```
+$ grunt release:alpha
+```
