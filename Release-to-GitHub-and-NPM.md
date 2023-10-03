@@ -59,3 +59,34 @@ Follow these steps to release a new version of the package. For now, we are rele
     ```
     grunt release:alpha
     ```
+1. It will run the build, and eventually ask you some questions. In particular, you will need to launch your 2FA app and paste in your one time password for NPM. Here is an example from an alpha release:
+
+    ```
+    ? Publish vxflw-early-access@alpha to npm? Yes
+    ? Please enter OTP for npm: 12345678
+    ? Commit (Release VexFlow 5.0.0-alpha.3)? Yes
+    ? Tag (5.0.0-alpha.3)? Yes
+    ? Push? Yes
+    ? Create a pre-release on GitHub (5.0.0-alpha.3)? Yes
+    $ grunt v309:remove
+    Running "v309:remove" (v309) task
+    rm 'releases/vexflow-min.js'
+    rm 'releases/vexflow-debug.js'
+
+    Done.
+    $ echo Successfully released vxflw-early-access 5.0.0-alpha.3 to https://github.com/vexflow/vexflow
+    Successfully released vxflw-early-access 5.0.0-alpha.3 to https://github.com/vexflow/vexflow
+    🔗 https://www.npmjs.com/package/vxflw-early-access
+    🔗 https://github.com/vexflow/vexflow/releases/tag/5.0.0-alpha.3
+    🏁 Done (in 65s.)
+    Removing build/ folder...
+    Enumerating objects: 3, done.
+    Counting objects: 100% (3/3), done.
+    Delta compression using up to 8 threads
+    Compressing objects: 100% (2/2), done.
+    Writing objects: 100% (2/2), 275 bytes | 275.00 KiB/s, done.
+    Total 2 (delta 1), reused 0 (delta 0), pack-reused 0
+    remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+    To github.com:vexflow/vexflow.git
+       5ef40369..caea05cb  main -> main
+    ```
