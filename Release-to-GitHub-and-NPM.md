@@ -1,0 +1,42 @@
+
+
+# During Development of V5
+To avoid accidentally overwriting V4 on NPM while we are developing V5, we have temporarily renamed the package to:
+
+`vxflw-early-access`
+
+https://www.npmjs.com/package/vxflw-early-access
+
+Follow these steps to release a new version of the package. For now, we are releasing `alpha` versions.
+
+## Prerequisites
+
+1. You need write access to this repository, so the release script can create a new tag and publish to GitHub. Your GitHub user name must be listed under: https://github.com/vexflow/vexflow/settings/access 
+1. You need to be a collaborator on the [NPM project](https://www.npmjs.com/package/vxflw-early-access). Make sure your NPM user name is listed under **Collaborators**.
+1. Set up [2FA for NPM](https://docs.npmjs.com/configuring-two-factor-authentication). Use a two-factor authentication app like Authy to generate a one-time password whenever NPM requests one.
+1. Log in to NPM.
+```
+npm login
+< paste your one time password >
+npm whoami
+< should show your NPM user name >
+```
+1. Clone the https://github.com/vexflow/vexflow repository directly. Do not use your personal fork (even if `upstream` is set to this repository). The `release-it` script works best when `origin` is set to git@github.com:vexflow/vexflow.git
+```bash
+$ git remote show origin
+
+* remote origin
+  Fetch URL: git@github.com:vexflow/vexflow.git
+  Push  URL: git@github.com:vexflow/vexflow.git
+  HEAD branch: main
+  Remote branch:
+    main tracked
+  Local branch configured for 'git pull':
+    main merges with remote main
+  Local ref configured for 'git push':
+    main pushes to main (up to date)
+```
+## Release Steps
+
+1. 
+1. 
