@@ -16,11 +16,12 @@ Follow these steps to release a new version of the package. For now, we are rele
 1. You need to be a collaborator on the [NPM project](https://www.npmjs.com/package/vxflw-early-access). Make sure your NPM user name is listed under **Collaborators**.
 1. Set up [2FA for NPM](https://docs.npmjs.com/configuring-two-factor-authentication). Use a two-factor authentication app like Authy to generate a one-time password whenever NPM requests one.
 1. Log in to NPM.
-```
-npm login
+```bash 
+$ npm login
 < paste your one time password >
-npm whoami
-< should show your NPM user name >
+
+$ npm whoami
+< this should show your NPM user name >
 ```
 1. **IMPORTANT**: Clone the https://github.com/vexflow/vexflow repository directly to a new directory. Do not use your personal fork (even if `upstream` is set to this repository). The `release-it` script works best when `origin` is set to `git@github.com:vexflow/vexflow.git`. Once you have cloned the repo, you can make all future releases from this directory.
 ```bash
