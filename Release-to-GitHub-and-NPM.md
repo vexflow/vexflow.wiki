@@ -3,7 +3,9 @@
 # During Development of V5
 To avoid accidentally overwriting V4 on NPM while we are developing V5, we have temporarily renamed the package to `vxflw-early-access`. See the NPM project at: https://www.npmjs.com/package/vxflw-early-access
 
-Follow these steps to release a new version of the package. For now, we are releasing `alpha` versions.
+Follow these steps to release a new version of the package.
+
+For now, we are releasing `alpha` versions.
 
 ## Prerequisites
 
