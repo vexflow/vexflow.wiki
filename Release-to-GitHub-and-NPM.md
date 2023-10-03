@@ -56,6 +56,6 @@ Follow these steps to release a new version of the package. For now, we are rele
 1. If you're unsure about this process, you can first do `grunt release:dry-run:alpha`. Adding the `dry-run` tag will walk you through the process without doing anything.
 1. If you're ready to release a new alpha, do this:
 
-```
-$ grunt release:alpha
-```
+    ```
+    grunt release:alpha
+    ```
