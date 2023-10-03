@@ -13,6 +13,11 @@ Follow these steps to release a new version of the package. For now, we are rele
 
 1. You need write access to this repository, so the release script can create a new tag and publish to GitHub. Your GitHub user name must be listed under: https://github.com/vexflow/vexflow/settings/access 
 1. Get a personal access token for GitHub, with the **repo** scope options all checked. See: https://github.com/settings/tokens/new?scopes=repo&description=release-it
+1. Add this GitHub token to your Bash profile: `export GITHUB_TOKEN="xxxxxxxxx..."` Open a new shell to make sure this works:
+    ```
+    $ echo $GITHUB_TOKEN
+    ghp_xxxxxxxxxxxxxxxxxx
+    ```
 1. You need to be a collaborator on the [NPM project](https://www.npmjs.com/package/vxflw-early-access). Make sure your NPM user name is listed under **Collaborators**.
 1. Set up [2FA for NPM](https://docs.npmjs.com/configuring-two-factor-authentication). Use a two-factor authentication app like Authy to generate a one-time password whenever NPM requests one.
 1. Log in to NPM.
