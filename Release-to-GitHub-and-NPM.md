@@ -10,7 +10,13 @@ For now, we are releasing `alpha` versions.
 ## Prerequisites
 
 1. You need write access to this repository, so the release script can create a new tag and publish to GitHub. Your GitHub user name must be listed under: https://github.com/vexflow/vexflow/settings/access 
-1. Get a personal access token for GitHub, with the **repo** scope options all checked. See: https://github.com/settings/tokens/new?scopes=repo&description=release-it
+1. Get a **personal access token** for GitHub, with the **repo** scope options all checked.
+    See: https://github.com/settings/tokens/new?scopes=repo&description=release-it
+
+    After you create the token, you can check this page to see that the access token exists: https://github.com/settings/tokens
+
+    This token allows release-it to automatically push to GitHub.
+
 1. Add this GitHub token to your Bash profile: `export GITHUB_TOKEN="xxxxxxxxx..."` Open a new shell to make sure this works:
     ```
     $ echo $GITHUB_TOKEN
