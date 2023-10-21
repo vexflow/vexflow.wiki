@@ -10,6 +10,7 @@ For now, we are releasing `alpha` versions.
 ## Prerequisites
 
 1. You need write access to this repository, so the release script can create a new tag and publish to GitHub. Your GitHub user name must be listed under: https://github.com/vexflow/vexflow/settings/access 
+1. Set up SSH Keys (TODO: elaborate on this point.)
 1. Get a **personal access token** for GitHub, with the **repo** scope options all checked.
     See: https://github.com/settings/tokens/new?scopes=repo&description=release-it
 
