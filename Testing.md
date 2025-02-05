@@ -112,3 +112,332 @@ TypeScript: Compiling 100 files...
 Done.
 ```
 
+4. These are the files in the `build/` directory.
+```
+
+  ~/Code/R/VexFlow/_5   main *2 ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── ✘ INT  10:59:11 ─╮
+❯                                                                                                                                                                                                                                                                            ─╯
+❯ ls -R build | sed -e 's/^/    /' -e 's/^    \.//' -e 's/^    build/build/'
+    cjs
+    esm
+    types
+
+build/cjs:
+    vexflow-bravura.js
+    vexflow-bravura.js.map
+    vexflow-core.js
+    vexflow-core.js.map
+    vexflow-debug-with-tests.js
+    vexflow-debug-with-tests.js.map
+    vexflow-debug.js
+    vexflow-debug.js.map
+    vexflow.js
+    vexflow.js.map
+
+build/esm:
+    entry
+    package.json
+    src
+    tests
+
+build/esm/entry:
+    vexflow-bravura.js
+    vexflow-core.js
+    vexflow-debug-with-tests.js
+    vexflow-debug.js
+    vexflow.js
+
+build/esm/src:
+    accidental.js
+    annotation.js
+    articulation.js
+    barnote.js
+    beam.js
+    bend.js
+    boundingbox.js
+    canvascontext.js
+    chordsymbol.js
+    clef.js
+    clefnote.js
+    crescendo.js
+    curve.js
+    dot.js
+    easyscore.js
+    element.js
+    factory.js
+    flag.js
+    font.js
+    fonts
+    formatter.js
+    fraction.js
+    frethandfinger.js
+    ghostnote.js
+    glyphnote.js
+    glyphs.js
+    gracenote.js
+    gracenotegroup.js
+    gracetabnote.js
+    index.js
+    keymanager.js
+    keysignature.js
+    keysignote.js
+    metrics.js
+    modifier.js
+    modifiercontext.js
+    multimeasurerest.js
+    music.js
+    note.js
+    notehead.js
+    notesubgroup.js
+    ornament.js
+    parenthesis.js
+    parser.js
+    pedalmarking.js
+    registry.js
+    rendercontext.js
+    renderer.js
+    repeatnote.js
+    stave.js
+    stavebarline.js
+    staveconnector.js
+    stavehairpin.js
+    staveline.js
+    stavemodifier.js
+    stavenote.js
+    staverepetition.js
+    stavesection.js
+    stavetempo.js
+    stavetext.js
+    stavetie.js
+    stavevolta.js
+    stem.js
+    stemmablenote.js
+    stringnumber.js
+    strokes.js
+    svgcontext.js
+    system.js
+    tables.js
+    tabnote.js
+    tabslide.js
+    tabstave.js
+    tabtie.js
+    textbracket.js
+    textdynamics.js
+    textnote.js
+    tickable.js
+    tickcontext.js
+    timesignature.js
+    timesignote.js
+    tremolo.js
+    tuning.js
+    tuplet.js
+    typeguard.js
+    util.js
+    version.js
+    vexflow.js
+    vibrato.js
+    vibratobracket.js
+    voice.js
+    web.js
+
+build/esm/src/fonts:
+    academico.js
+    academicobold.js
+    bravura.js
+    gonville.js
+    petaluma.js
+    petalumascript.js
+
+build/esm/tests:
+    accidental_tests.js
+    annotation_tests.js
+    articulation_tests.js
+    auto_beam_formatting_tests.js
+    barline_tests.js
+    beam_tests.js
+    bend_tests.js
+    boundingbox_tests.js
+    chordsymbol_tests.js
+    clef_tests.js
+    crossbeam_tests.js
+    curve_tests.js
+    demo_petzold_tests.js
+    dot_tests.js
+    easyscore_tests.js
+    factory_tests.js
+    font_tests.js
+    formatter
+    formatter_tests.js
+    fraction_tests.js
+    ghostnote_tests.js
+    glyphnote_tests.js
+    gracenote_tests.js
+    gracetabnote_tests.js
+    index.js
+    key_clef_tests.js
+    keymanager_tests.js
+    keysignature_tests.js
+    mocks.js
+    modifier_tests.js
+    multimeasurerest_tests.js
+    music_tests.js
+    notehead_tests.js
+    notesubgroup_tests.js
+    offscreencanvas_tests.js
+    ornament_tests.js
+    parser_tests.js
+    pedalmarking_tests.js
+    percussion_tests.js
+    qunit
+    registry_tests.js
+    renderer_tests.js
+    rests_tests.js
+    rhythm_tests.js
+    stave_tests.js
+    staveconnector_tests.js
+    stavehairpin_tests.js
+    staveline_tests.js
+    stavemodifier_tests.js
+    stavenote_tests.js
+    stavetie_tests.js
+    stringnumber_tests.js
+    strokes_tests.js
+    style_tests.js
+    tabnote_tests.js
+    tabslide_tests.js
+    tabstave_tests.js
+    tabtie_tests.js
+    textbracket_tests.js
+    textnote_tests.js
+    threevoice_tests.js
+    tickcontext_tests.js
+    timesignature_tests.js
+    tremolo_tests.js
+    tuning_tests.js
+    tuplet_tests.js
+    typeguard_tests.js
+    unison_tests.js
+    vexflow_test_helpers.js
+    vf_prefix_tests.js
+    vibrato_tests.js
+    vibratobracket_tests.js
+    voice_tests.js
+
+build/esm/tests/formatter:
+    framestack.js
+    tests.js
+
+build/esm/tests/qunit:
+    qunit.js
+
+build/types:
+    entry
+    src
+
+build/types/entry:
+    vexflow-bravura.d.ts
+    vexflow-core.d.ts
+    vexflow-debug.d.ts
+    vexflow.d.ts
+
+build/types/src:
+    accidental.d.ts
+    annotation.d.ts
+    articulation.d.ts
+    barnote.d.ts
+    beam.d.ts
+    bend.d.ts
+    boundingbox.d.ts
+    canvascontext.d.ts
+    chordsymbol.d.ts
+    clef.d.ts
+    clefnote.d.ts
+    crescendo.d.ts
+    curve.d.ts
+    dot.d.ts
+    easyscore.d.ts
+    element.d.ts
+    factory.d.ts
+    flag.d.ts
+    font.d.ts
+    fonts
+    formatter.d.ts
+    fraction.d.ts
+    frethandfinger.d.ts
+    ghostnote.d.ts
+    glyphnote.d.ts
+    glyphs.d.ts
+    gracenote.d.ts
+    gracenotegroup.d.ts
+    gracetabnote.d.ts
+    index.d.ts
+    keymanager.d.ts
+    keysignature.d.ts
+    keysignote.d.ts
+    metrics.d.ts
+    modifier.d.ts
+    modifiercontext.d.ts
+    multimeasurerest.d.ts
+    music.d.ts
+    note.d.ts
+    notehead.d.ts
+    notesubgroup.d.ts
+    ornament.d.ts
+    parenthesis.d.ts
+    parser.d.ts
+    pedalmarking.d.ts
+    registry.d.ts
+    rendercontext.d.ts
+    renderer.d.ts
+    repeatnote.d.ts
+    stave.d.ts
+    stavebarline.d.ts
+    staveconnector.d.ts
+    stavehairpin.d.ts
+    staveline.d.ts
+    stavemodifier.d.ts
+    stavenote.d.ts
+    staverepetition.d.ts
+    stavesection.d.ts
+    stavetempo.d.ts
+    stavetext.d.ts
+    stavetie.d.ts
+    stavevolta.d.ts
+    stem.d.ts
+    stemmablenote.d.ts
+    stringnumber.d.ts
+    strokes.d.ts
+    svgcontext.d.ts
+    system.d.ts
+    tables.d.ts
+    tabnote.d.ts
+    tabslide.d.ts
+    tabstave.d.ts
+    tabtie.d.ts
+    textbracket.d.ts
+    textdynamics.d.ts
+    textnote.d.ts
+    tickable.d.ts
+    tickcontext.d.ts
+    timesignature.d.ts
+    timesignote.d.ts
+    tremolo.d.ts
+    tuning.d.ts
+    tuplet.d.ts
+    typeguard.d.ts
+    util.d.ts
+    version.d.ts
+    vexflow.d.ts
+    vibrato.d.ts
+    vibratobracket.d.ts
+    voice.d.ts
+    web.d.ts
+
+build/types/src/fonts:
+    academico.d.ts
+    academicobold.d.ts
+    bravura.d.ts
+    gonville.d.ts
+    petaluma.d.ts
+    petalumascript.d.ts
+```
