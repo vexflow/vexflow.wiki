@@ -1,11 +1,4 @@
-
-
-# During Development of V5
-To avoid accidentally overwriting V4 on NPM while we are developing V5, we have temporarily renamed the package to `vxflw-early-access`. See the NPM project at: https://www.npmjs.com/package/vxflw-early-access
-
-Follow these steps to release a new version of the package.
-
-For now, we are releasing `alpha` versions.
+Follow these steps to release a new version of VexFlow.
 
 ## Prerequisites
 
@@ -23,7 +16,7 @@ For now, we are releasing `alpha` versions.
     $ echo $GITHUB_TOKEN
     < it should print out your token, which looks like ghp_xxxxxxxxxxxxxxxxxx >
     ```
-1. You need to be a collaborator on the [NPM project](https://www.npmjs.com/package/vxflw-early-access). Make sure your NPM user name is listed under **Collaborators**.
+1. You need to be a collaborator on the [NPM project](https://www.npmjs.com/package/vexflow). Make sure your NPM user name is listed under **Collaborators**.
 1. Set up [2FA for NPM](https://docs.npmjs.com/configuring-two-factor-authentication). Use a two-factor authentication app like Authy to generate a one-time password whenever NPM requests one.
 1. Log in to NPM.
 
@@ -72,7 +65,7 @@ For now, we are releasing `alpha` versions.
 1. It will run the build, and eventually ask you some questions. In particular, you will need to launch your 2FA app and paste in your one time password for NPM. Here is an example from an alpha release:
 
     ```
-    ? Publish vxflw-early-access@alpha to npm? Yes
+    ? Publish vexflow@alpha to npm? Yes
     ? Please enter OTP for npm: 12345678
     ? Commit (Release VexFlow 5.0.0-alpha.3)? Yes
     ? Tag (5.0.0-alpha.3)? Yes
@@ -84,9 +77,9 @@ For now, we are releasing `alpha` versions.
     rm 'releases/vexflow-debug.js'
 
     Done.
-    $ echo Successfully released vxflw-early-access 5.0.0-alpha.3 to https://github.com/vexflow/vexflow
-    Successfully released vxflw-early-access 5.0.0-alpha.3 to https://github.com/vexflow/vexflow
-    🔗 https://www.npmjs.com/package/vxflw-early-access
+    $ echo Successfully released vexflow 5.0.0-alpha.3 to https://github.com/vexflow/vexflow
+    Successfully released vexflow 5.0.0-alpha.3 to https://github.com/vexflow/vexflow
+    🔗 https://www.npmjs.com/package/vexflow
     🔗 https://github.com/vexflow/vexflow/releases/tag/5.0.0-alpha.3
     🏁 Done (in 65s.)
     Removing build/ folder...
