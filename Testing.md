@@ -130,7 +130,7 @@ esm/
 types/
 ```
 <details>
-  <summary><u>CLICK TO SEE LIST OF FILES</u></summary>
+  <summary><u>CLICK TO SEE LIST OF FILES in <b>build/</b></u></summary>
 
 ```
 ❯ ls -R build | sed -e 's/^/    /' -e 's/^    \.//' -e 's/^    build/build/'
@@ -456,3 +456,7 @@ build/types/src/fonts:
 ```
 
 </details>
+
+5. Open `vexflow/tests/flow.html` and make sure the visual tests pass.
+
+5. Open the files in `vexflow/demos/` and make sure each shows the correct output.
