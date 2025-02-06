@@ -112,15 +112,17 @@ TypeScript: Compiling 100 files...
 Done.
 ```
 
-4. These are the files in the `build/` directory.
+4. The `build/` directory contains three subdirectories:
 ```
+cjs/
+esm/
+types/
+```
+<details>
+  <summary><u>CLICK TO SEE LIST OF FILES</u></summary>
 
-  ~/Code/R/VexFlow/_5   main *2 ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── ✘ INT  10:59:11 ─╮
-❯                                                                                                                                                                                                                                                                            ─╯
+```
 ❯ ls -R build | sed -e 's/^/    /' -e 's/^    \.//' -e 's/^    build/build/'
-    cjs
-    esm
-    types
 
 build/cjs:
     vexflow-bravura.js
@@ -441,3 +443,5 @@ build/types/src/fonts:
     petaluma.d.ts
     petalumascript.d.ts
 ```
+
+</details>
