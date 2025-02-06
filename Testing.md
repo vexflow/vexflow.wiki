@@ -459,4 +459,6 @@ build/types/src/fonts:
 
 5. Open `vexflow/tests/flow.html` and make sure the visual tests pass.
 
-5. Open the files in `vexflow/demos/` and make sure each shows the correct output.
+<img width="800" alt="visual_test" src="https://github.com/user-attachments/assets/99c518d9-abbc-40a7-ac0a-51eb43cc3e47" />
+
+6. Open the files in `vexflow/demos/` and make sure each shows the correct output.
