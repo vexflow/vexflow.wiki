@@ -6,7 +6,13 @@ Test thoroughly before making new releases!
 origin	git@github.com:vexflow/vexflow.git (fetch)
 origin	git@github.com:vexflow/vexflow.git (push)
 ```
+
+
 2. Run the test script: `grunt test`
+
+<details>
+  <summary><u>CLICK TO SEE <b><code>grunt test</code></b> OUTPUT</u></summary>
+
 ```
 ❯ grunt test
 Running "clean:build" (clean) task
@@ -38,8 +44,12 @@ Testing tests/flow-headless-browser.html .......................................
 
 Done.
 ```
+</details>
 
 3. Run the full `grunt` build:
+<details>
+  <summary><u>CLICK TO <b><code>grunt</code></b> OUTPUT</u></summary>
+
 ```
 ❯ grunt
 Running "clean:build" (clean) task
@@ -111,6 +121,7 @@ TypeScript: Compiling 100 files...
 
 Done.
 ```
+</details>
 
 4. The `build/` directory contains three subdirectories:
 ```
