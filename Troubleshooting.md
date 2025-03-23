@@ -1,5 +1,5 @@
 # SVG
-When you output a SVG score, VexFlow will create `<text>` elements for each music symbol.
+When you output an SVG score, VexFlow will create `<text>` elements for each music symbol.
 
 If the music symbols look like empty squares, please check for the following issues:
 
