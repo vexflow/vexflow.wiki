@@ -1,28 +1,29 @@
-# Hello World in TypeScript
+This guide helps you successfully import `VexFlow` in your TypeScript projects:
 
-This guide helps you get set up so that you can:
-
-```
+```ts
 import { StaveNote } from "vexflow";
 ```
 
-Get the starter project from: https://github.com/ronyeh/vexflow-example-typescript-hello-world
+Get the starter project from:
 
-Tips to make the `import` keyword work!
+## https://github.com/ronyeh/vexflow-example-typescript-hello-world
 
-package.json contains
+
+To make the `import` keyword work...
+
+`package.json` contains:
 ```
   "type": "module"
 ```
 
-tsconfig.json contains
+`tsconfig.json` contains:
 ```
   "module": "nodenext",
   "moduleResolution": "nodenext",
 ```
 
 
-So let's make an empty project:
+Let's make an empty project:
 
 ```
 npm init -y
@@ -50,7 +51,7 @@ import { VexFlow } from "vexflow";
 console.log(VexFlow.BUILD);
 ```
 
-Edit your package.json to add "build" and "start" scripts:
+Edit your `package.json` to add **build** and **start** scripts:
 ```json
   "scripts": {
     "build": "tsc",
@@ -58,10 +59,10 @@ Edit your package.json to add "build" and "start" scripts:
   },
 ```
 
-Edit your tsconfig.json to specify the input and output directories:
+Edit your `tsconfig.json` to specify the input and output directories:
 ```
-    "rootDir": "./src" /* Specify the root folder within your source files. */,
-    "outDir": "./build" /* Specify an output folder for all emitted files. */,
+    "rootDir": "./src",
+    "outDir": "./build",
 
 ```
 
