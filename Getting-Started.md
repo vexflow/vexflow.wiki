@@ -4,3 +4,5 @@
 
 # More
 
+# TypeScript
+[[Hello World in TS]]
